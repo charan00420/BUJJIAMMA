@@ -1,0 +1,5 @@
+Image fitting update:
+- Memory photos now use object-fit: contain so the full original photo is visible.
+- The fixed image frame keeps the cards aligned without cutting off faces or important details.
+- The hover zoom was removed because it could make the photos look cropped.
+Replace the existing Bujjiamma folder contents with this package, keeping the folder structure intact.

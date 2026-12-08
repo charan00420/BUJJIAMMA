@@ -1,0 +1,17 @@
+BUJJIAMMA MEMORIES FIX
+
+This folder contains the corrected website files and all five images.
+
+1. Copy/merge the contents of this Bujjiamma_fixed folder into your existing Bujjiamma project folder.
+2. Allow Windows to replace index.html, style.css and script.js if asked.
+3. Keep the assets/images folder structure exactly as included.
+4. Open the Bujjiamma folder in VS Code (the folder containing index.html).
+5. Run your existing Live Server from this index.html, or open index.html in the browser.
+6. Refresh with Ctrl+F5.
+
+Image paths used by the page:
+./assets/images/memory1.webp
+./assets/images/memory2.webp
+./assets/images/memory3.webp
+./assets/images/memory4.png
+./assets/images/memory5.webp
